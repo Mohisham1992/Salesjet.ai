@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SalesJet.ai — AI Sales Agent</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body { background: #060D1A; font-family: 'IBM Plex Sans', sans-serif; }
+      ::-webkit-scrollbar { width: 4px; height: 4px; }
+      ::-webkit-scrollbar-track { background: #0A1628; }
+      ::-webkit-scrollbar-thumb { background: #1E3A5F; border-radius: 99px; }
+      ::-webkit-scrollbar-thumb:hover { background: #2563EB; }
+      select option { background: #0F1F3D; color: #F1F5F9; }
+      input::placeholder, textarea::placeholder { color: #475569; }
+      @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(16px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes pulse-dot {
+        0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(16,185,129,0.4); }
+        50%       { opacity: 0.8; box-shadow: 0 0 0 6px rgba(16,185,129,0); }
+      }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      @keyframes shimmer {
+        0%   { background-position: -400px 0; }
+        100% { background-position: 400px 0; }
+      }
+      .fade-up { animation: fadeUp 0.4s ease forwards; }
+      .fade-up-1 { animation: fadeUp 0.4s 0.05s ease both; }
+      .fade-up-2 { animation: fadeUp 0.4s 0.10s ease both; }
+      .fade-up-3 { animation: fadeUp 0.4s 0.15s ease both; }
+      .fade-up-4 { animation: fadeUp 0.4s 0.20s ease both; }
+      .fade-up-5 { animation: fadeUp 0.4s 0.25s ease both; }
+      .fade-up-6 { animation: fadeUp 0.4s 0.30s ease both; }
+      .pulse-dot { animation: pulse-dot 2s infinite; }
+      .spin { animation: spin 1s linear infinite; }
+      .kpi-card { transition: all 0.25s ease; }
+      .kpi-card:hover { transform: translateY(-2px); }
+      .nav-btn { transition: all 0.15s ease; }
+      .nav-btn:hover { background: rgba(37,99,235,0.12) !important; }
+      .row-hover { transition: background 0.12s; }
+      .row-hover:hover { background: rgba(15,31,61,0.9) !important; }
+      .btn-primary { transition: all 0.2s ease; }
+      .btn-primary:hover { filter: brightness(1.1); transform: translateY(-1px); box-shadow: 0 8px 24px rgba(37,99,235,0.35); }
+      .tag { font-family: 'IBM Plex Mono', monospace; }
+      .mono { font-family: 'IBM Plex Mono', monospace; }
+      .heading { font-family: 'Syne', sans-serif; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
